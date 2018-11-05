@@ -93,7 +93,7 @@ then you can create a run script in your package.json
 ```json
 {
   "scripts": {
-    "@cssinsurance/angular-lingua-gui": "angular-lingua-gui src/locales/locales.ts"
+    "@cssinsurance/angular-lingua-gui": "angular-lingua-gui src/locales/locales.ts deu ita fra"
   }
 }
 ```
