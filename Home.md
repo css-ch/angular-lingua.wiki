@@ -42,12 +42,10 @@ export const LOCALES =  {
     'ita': 'quadro di traduzione',
     'fra': 'cadre de traduction'
   },
-  'GREETINGS': {
-    'GREETING_MALE': {
-      'deu': 'hallo herr {{NAME}}',
-      'ita': 'ciao signor {{NAME}}',
-      'fra': 'bonjour monsieur {{NAME}}'
-    }
+  'GREETING_MALE': {
+    'deu': 'hallo herr {{NAME}}',
+    'ita': 'ciao signor {{NAME}}',
+    'fra': 'bonjour monsieur {{NAME}}'
   },
   'FLAG': {
     'deu': 'dies \"{{FLAG}}\" ist eine Flagge',
