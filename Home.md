@@ -54,7 +54,7 @@ export class SomeModule { }
 you then need to create a file where you want to store your translations.
 e. g. src/locales/locales.ts
 
-You can have variables in your Translations with two curly braces like {{NAME}}. to escape a variable you can do it like this \\{{NAME}}.
+You can have variables in your Translations with two curly braces like "{{NAME}}". to escape a variable you can do it like this "\\\\{{NAME}}".
 
 ```typescript
 export const LOCALES =  {
