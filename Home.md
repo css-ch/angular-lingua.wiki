@@ -1,6 +1,6 @@
 # AngularLingua
 
-Is a Translation framework for Angular.
+AngularLingua is an easy to use Translation Library with Typescript autocompletion and Compile-time safety that your Translation exists.
 
 ## Getting started
 
@@ -10,7 +10,7 @@ First, you need to install the library.
 npm i @cssinsurance/angular-lingua
 ```
 
-then you can register it in your app module.
+then you can register it in your app module. The language you set in the forRoot method will be the Default language. it can later be changed at runtime.
 
 ```typescript
 import { BrowserModule } from '@angular/platform-browser';
@@ -30,6 +30,22 @@ import { AppComponent } from './app.component';
   bootstrap: [AppComponent]
 })
 export class AppModule { }
+```
+
+in other components, you can just include it without the forRoot method.
+
+```typescript
+...
+import { TranslationModule } from '@cssinsurance/angular-lingua';
+
+@NgModule({
+  ...
+  imports: [
+    TranslationModule
+  ],
+  ...
+})
+export class SomeModule { }
 ```
 
 you then need to create a file where you want to store your translations.
