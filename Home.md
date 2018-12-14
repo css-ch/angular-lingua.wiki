@@ -51,6 +51,8 @@ export class SomeModule { }
 you then need to create a file where you want to store your translations.
 e. g. src/locales/locales.ts
 
+You can have variables in your Translations with two curly braces like {{NAME}}. to escape a variable you can do it like this \\{{NAME}}.
+
 ```typescript
 export const LOCALES =  {
   'TITLE': {
@@ -71,8 +73,7 @@ export const LOCALES =  {
 };
 ```
 
-It is important that you use this structure.
-you can also have nested translations.
+It is important that you use this structure. When you want the Translation GUI to work properly.
 
 To use your translations in a component you first have to import it
 into object scope.
