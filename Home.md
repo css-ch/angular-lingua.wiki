@@ -106,7 +106,7 @@ you can install the GUI with
 npm i --save-dev @cssinsurance/angular-lingua-gui
 ```
 
-then you can create a run script in your package.json
+then you can create a run script in your package.json. the first parameter is where your location file is stored. After that, you can specify the language keys.
 
 ```json
 {
