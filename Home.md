@@ -96,7 +96,7 @@ export class AppComponent {
 ```
 
 you are now able to use your translations in appComponent.   
-you can find the usage example of the others in the translation modules section
+You can find the different methods of doing a translation in the specific pages.
 
 ## GUI
 
