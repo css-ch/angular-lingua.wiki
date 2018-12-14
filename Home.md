@@ -2,6 +2,9 @@
 
 AngularLingua is an easy to use Translation Library with Typescript autocompletion and Compile-time safety that your Translation exists.
 
+## Important
+If you want the Compile-time safety to work you have to build it with aot enabled.
+
 ## Getting started
 
 First, you need to install the library.
